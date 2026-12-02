@@ -4,7 +4,7 @@ This is a data analysis querying and visualization portfolio project to support 
 
 https://public.tableau.com/views/AnalysisforMassachusettsGeneralHospitalAnnualPerformanceReport/Procedures?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
 
-Tools utilized: SQLite, DB Browser for SQLite, Tableau Desktop Public Edition
+Tools utilized: SQLite, DB Browser for SQLite, Tableau Public Desktop 
 
 Analysis Objectives:
 
